@@ -1,0 +1,10 @@
+PLAN.md
+out/
+out1/
+out2/
+node_modules/
+__pycache__/
+.env
+.env.*
+*.log
+.DS_Store
